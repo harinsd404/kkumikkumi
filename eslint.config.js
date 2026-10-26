@@ -13,6 +13,7 @@ export default tseslint.config(
       'apps/desktop/src/preload/**',
       'apps/desktop/scripts/**',
       'apps/sync-server/**',
+      '.claude/hooks/**',
       '**/*.config.{ts,js}',
     ],
     languageOptions: { globals: globals.node },
@@ -23,7 +24,7 @@ export default tseslint.config(
     plugins: { 'react-hooks': reactHooks },
     rules: {
       ...reactHooks.configs.recommended.rules,
-      // 보드 렌더러는 electron을 import하지 않는다(CLAUDE.md 아키텍처 원칙).
+      // 보드 렌더러는 electron을 import하지 않는다(.claude/rules/architecture.md).
       'no-restricted-imports': ['error', { paths: ['electron'] }],
     },
   },
