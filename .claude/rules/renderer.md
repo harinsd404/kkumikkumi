@@ -19,7 +19,7 @@ paths:
 - 블록 style·decor는 변환 함수(`board/style.ts`)로만 CSS가 됩니다. 원시 CSS 문자열 경로를 만들지 마세요.
 - 색 고르기는 어디서나 같은 팔레트(`app/Swatches.tsx`, `ui/ColorPicker.tsx`)를 씁니다. 시간표 칸 색만 테마 톤 번호.
 - 폰트는 `board/fonts.ts` 레지스트리(fontId → 번들 woff2). 미등록 ID는 기본 폰트.
-- 블록은 크기(S/M/L/W)마다 레이아웃이 다릅니다. 새 블록은 크기별로 따로 그립니다.
+- 블록은 크기(S/M/L/W)마다 레이아웃이 다릅니다. 새 블록은 크기별로 따로 그립니다. 이미지 블록은 `span`이 있으면 그 칸 수를 씁니다.
 
 ## 동작 규칙
 

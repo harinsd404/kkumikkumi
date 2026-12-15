@@ -31,6 +31,7 @@ paths:
 
 ## 에셋 · 일기 사진
 
+- 사진 요청 실패는 제한적으로 재시도하고 창 재방문 시 복구합니다. 에셋 오류는 캐시하지 않고 경로 없는 오류 종류만 기록합니다(`assets/protocol.ts`, 실제 Electron 검사 `test:images`).
 - 에셋: 입력 PNG/JPG/WebP → sharp 디코딩 → 긴 변 상한(image 3200px) → PNG(투명) 또는 JPEG로 재인코딩 → sha256. 저장 형식은 PNG/JPEG만.
 - 일기 사진은 `userData/diary/<hash>.<ext>`(폴더 0700), `kkumi-asset://diary/`로 표시. 앱이 저장한 사진만 참조할 수 있고 쓰지 않는 사진은 시작 때 정리(10분 유예).
 

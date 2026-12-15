@@ -13,7 +13,7 @@ macOS·Windows x64 데스크탑 앱. 일반 창 안의 "보드"를 위젯 블록
 ## 명령어
 
 - 개발 실행: `pnpm dev` (main/IPC 코드를 바꾸면 다시 켜야 반영)
-- 검증: `pnpm typecheck`, `pnpm lint`(ESLint + Prettier), `pnpm test`(Vitest), `pnpm test:electron`(main 프로세스 테스트 — SQLite·sharp를 Electron의 Node로 실행)
+- 검증: `pnpm typecheck`, `pnpm lint`(ESLint + Prettier), `pnpm test`(Vitest), `pnpm test:electron`(main 프로세스 테스트 — SQLite·sharp를 Electron의 Node로 실행), 실제 Electron 창 검사 `pnpm --filter @kkumikkumi/desktop test:images|test:editor|test:window`
 - 빌드: `pnpm build` / macOS DMG: `pnpm dist` / Windows 설치 파일(Windows에서): `pnpm --filter @kkumikkumi/desktop dist:win`
 - 새 패키지: `pnpm add <패키지> --filter <워크스페이스>`. 추가할 때 이유와 대안을 `docs/dependencies.md`에 한 줄로 적습니다. 네이티브 모듈은 최소화합니다.
 
