@@ -19,7 +19,7 @@ macOS·Windows x64 데스크탑 앱. 일반 창 안의 "보드"를 위젯 블록
 
 ## 절대 어기면 안 되는 규칙
 
-Claude Code에서는 `.claude/hooks/`가 자동으로 차단하지만, 다른 도구는 직접 지켜야 합니다.
+Claude Code에서는 `.claude/hooks/`가 자동으로 차단하지만, 다른 도구는 직접 지켜야 합니다. CI(`.github/scripts/check-invariants.mjs`)도 마이그레이션 수정, 창 보안 설정 완화, 퓨즈 완화를 검사합니다.
 
 - 패키지 매니저는 **pnpm만** 사용합니다. `npm install`, `yarn`, `bun`, `npx`를 쓰지 마세요.
 - **이미 있는 DB 마이그레이션 파일(`apps/desktop/src/main/db/migrations/NNN_*.ts`)은 수정하지 않습니다.** 배포된 사용자 DB가 이미 그 버전을 지났습니다. 바꿀 것이 있으면 다음 번호의 새 마이그레이션을 추가합니다.

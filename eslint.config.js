@@ -14,6 +14,7 @@ export default tseslint.config(
       'apps/desktop/scripts/**',
       'apps/sync-server/**',
       '.claude/hooks/**',
+      '.github/scripts/**',
       '**/*.config.{ts,js}',
     ],
     languageOptions: { globals: globals.node },

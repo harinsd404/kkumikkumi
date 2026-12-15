@@ -1,5 +1,7 @@
 # M0 펫 스파이크 결과
 
+> 기록 보존용입니다. 데스크탑 펫은 계획에서 뺐습니다(`.claude/rules/product.md` "하지 않는 것"). 기능을 새로 만들지 마세요.
+
 - 코드: `spikes/pet-proto/` (본 앱 워크스페이스 밖, Electron 44.7.0, 번들러 없음)
 - 실행: `pnpm install` → `pnpm build:helper` → `pnpm start`(수동 확인, 메뉴 "펫"에 스위치) / `pnpm autotest`(자동 측정, `logs/autotest.json`)
 - 환경: macOS 26.5.1, Apple Silicon(arm64), 120Hz 화면, 미서명 dev 실행, 2026-10-13
