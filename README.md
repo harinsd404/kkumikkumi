@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/harinsd404/kkumikkumi/releases/download/v0.4.0/kkumikkumi-0.4.0-arm64.dmg"><b>⬇ macOS (Apple Silicon)</b></a>
+  <a href="https://github.com/harinsd404/kkumikkumi/releases/download/v0.4.2/kkumikkumi-0.4.2-arm64.dmg"><b>⬇ macOS (Apple Silicon)</b></a>
   ·
-  <a href="https://github.com/harinsd404/kkumikkumi/releases/download/v0.4.0/kkumikkumi-0.4.0-x64-setup.exe"><b>⬇ Windows (x64)</b></a>
+  <a href="https://github.com/harinsd404/kkumikkumi/releases/download/v0.4.2/kkumikkumi-0.4.2-x64-setup.exe"><b>⬇ Windows (x64)</b></a>
   <br />
   <a href="https://github.com/harinsd404/kkumikkumi/releases/latest">최신 릴리스</a> · <a href="CHANGELOG.md">업데이트 내역</a>
 </p>
@@ -35,7 +35,7 @@
 
 | 기능                | 설명                                                                                                                                               |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **보드 편집**       | 위젯 갤러리에서 끌어다 놓기, 크기 바꾸기(S/M/L), 격자 스냅, 실행 취소/다시 실행, 자동 저장                                                         |
+| **보드 편집**       | 위젯 갤러리에서 끌어다 놓기, 크기 바꾸기(S/M/L, 이미지는 1×1~8×5 칸), 격자 스냅, 실행 취소/다시 실행, 자동 저장                                    |
 | **사진·스티커**     | 자유 배치(이동·회전·크기·앞뒤 순서), 사진 끌어서 보이는 부분 조정, 스티커의 흰 배경 지우기, 위젯 뒤 배경 사진                                      |
 | **할 일**           | 카테고리별 할 일, 마감일, 작은 달력(날짜별 남은 할 일 수)과 고른 날 보기, 검색, 끌어서 다른 카테고리·스프린트로 옮기기, 보드의 "오늘의 할 일" 위젯 |
 | **스프린트**        | "중간고사 대비 10/20~11/2"처럼 기간·목표를 정하고 그동안 끝낼 할 일 모으기, 진행률·D-N, 달력의 기간 줄, 스프린트 위젯                              |
@@ -108,12 +108,12 @@
 
 **macOS (Apple Silicon, M1 이상)**
 
-1. [릴리스 페이지](https://github.com/harinsd404/kkumikkumi/releases/latest)에서 `kkumikkumi-0.4.0-arm64.dmg`를 받아 열고 **꾸미꾸미**를 Applications로 끌어 놓습니다.
+1. [릴리스 페이지](https://github.com/harinsd404/kkumikkumi/releases/latest)에서 `kkumikkumi-0.4.2-arm64.dmg`를 받아 열고 **꾸미꾸미**를 Applications로 끌어 놓습니다.
 2. 처음 열 때 경고가 뜨면 **시스템 설정 → 개인정보 보호 및 보안 → 확인 없이 열기**를 누릅니다.
 
 **Windows (x64)**
 
-1. 릴리스 페이지에서 `kkumikkumi-0.4.0-x64-setup.exe`를 받아 실행합니다.
+1. 릴리스 페이지에서 `kkumikkumi-0.4.2-x64-setup.exe`를 받아 실행합니다.
 2. SmartScreen 경고가 뜨면 **추가 정보 → 실행**을 누릅니다.
 
 이전 버전 위에 덮어쓰면 데이터는 그대로 남습니다. 버전별 변경은 [CHANGELOG.md](CHANGELOG.md)에 있습니다.
@@ -196,13 +196,14 @@ docs/              확인된 사실, 의존성, 폰트 라이선스, 배포·Win
 - [x] AI로 시간표 만들기·바꾸기, 사진 삭제 후 저장 오류 수정 (0.2.1)
 - [x] 스프린트, 일기, 습관, 공부 통계·진행률·시계 위젯, 위젯 배경 사진, 할 일 끌어서 옮기기 (0.3.0)
 - [x] Windows 지원, 개인 서버 동기화 (0.4.0)
+- [x] 이미지 위젯 칸 크기, 모니터에 맞는 창 크기, 도메인 없는 HTTPS 동기화 (0.4.2)
 - [ ] 개발자 ID 서명·공증(macOS·Windows), Intel Mac 지원
 
 ## 기여
 
 기여해 주신 분들께 감사드립니다.
 
-- [@somonox](https://github.com/somonox): 사진 삭제 후 저장 오류 수정, AI 시간표 쓰기 도구 `set_timetable` ([PR #1](https://github.com/harinsd404/kkumikkumi/pull/1)), Windows 지원과 개인 서버 동기화 ([PR #2](https://github.com/harinsd404/kkumikkumi/pull/2))
+- [@somonox](https://github.com/somonox): 사진 삭제 후 저장 오류 수정, AI 시간표 쓰기 도구 `set_timetable` ([PR #1](https://github.com/harinsd404/kkumikkumi/pull/1)), Windows 지원과 개인 서버 동기화 ([PR #2](https://github.com/harinsd404/kkumikkumi/pull/2)), 이미지 위젯 칸 크기·사진 복구 ([PR #3](https://github.com/harinsd404/kkumikkumi/pull/3)), 모니터에 맞는 창 크기 ([PR #4](https://github.com/harinsd404/kkumikkumi/pull/4))
 
 버그 제보나 제안은 [Issues](https://github.com/harinsd404/kkumikkumi/issues)에, 코드 기여는 Pull Request로 보내 주세요. 보내기 전에 `pnpm typecheck && pnpm lint && pnpm test && pnpm test:electron`을 통과하는지 확인해 주세요.
 
