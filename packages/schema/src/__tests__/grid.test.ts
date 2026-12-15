@@ -3,7 +3,7 @@ import { canPlace, findFreeSlot, placeWithPush, rectsOverlap, type GridItem } fr
 
 const grid = { cols: 8, rows: 5 }
 
-// CLAUDE.md 스케치: 캘린더(좌, 큼), 이미지(우상), 투두(우하)를 2x2 블록으로 근사
+// 초기 스케치: 캘린더(좌, 큼), 이미지(우상), 투두(우하)를 2x2 블록으로 근사
 const sketch: GridItem[] = [
   { id: 'cal', col: 0, row: 0, w: 2, h: 2 },
   { id: 'img', col: 6, row: 0, w: 2, h: 2 },

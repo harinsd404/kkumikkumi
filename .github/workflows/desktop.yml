@@ -7,6 +7,19 @@ on:
 permissions:
   contents: read
 jobs:
+  invariants:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      # PR은 기준 브랜치와, push는 직전 커밋과 비교한다. 새 브랜치 첫 push처럼 기준이 없으면 비교는 건너뛴다.
+      - run: node .github/scripts/check-invariants.mjs "$BASE"
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
   desktop:
     strategy:
       fail-fast: false

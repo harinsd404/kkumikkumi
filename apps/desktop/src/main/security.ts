@@ -31,7 +31,7 @@ export function hardenWebContents(contents: WebContents): void {
   })
 }
 
-/** 모든 창에 같은 보안 설정(CLAUDE.md 보안 규칙) */
+/** 모든 창에 같은 보안 설정(.claude/rules/security.md) */
 export function secureWebPreferences(): Electron.WebPreferences {
   return {
     preload: join(__dirname, '../preload/index.js'),
